@@ -1,0 +1,12 @@
+{
+  "folder": "knowledge-base",
+  "newFileLocation": "wiki",
+  "attachmentFolderPath": "raw/images",
+  "useMarkdownLinks": true,
+  "showLineNumber": true,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "promptDelete": false,
+  "editorFontSize": 16,
+  "autoConvertHtml": true
+}
